@@ -114,6 +114,7 @@ set(OCT_ROC_HEADERS
   base/roc_mcs.h
   base/roc_mcs_priv.h
   base/roc_ml.h
+  base/roc_ml_mbox.h
   base/roc_ml_priv.h
   base/roc_model.h
   base/roc_nix.h
